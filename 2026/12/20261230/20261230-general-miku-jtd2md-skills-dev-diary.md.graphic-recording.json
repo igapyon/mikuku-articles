@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "placements": [
+    {
+      "kind": "section-005",
+      "target": "images/005.png",
+      "link": "![おわりに](images/005.png)",
+      "sha256": "fd68f93584009ad6358caa4c1190f380c84eee0c44673ab95fd70c53b65ba7b9",
+      "terminal": false
+    },
+    {
+      "kind": "section-004",
+      "target": "images/004.png",
+      "link": "![手元で使えるようにまとめる](images/004.png)",
+      "sha256": "e61c71553cfd84d972429f75b75f27ebf6dff7fbae2b078523c040b618bca7a3",
+      "terminal": false
+    },
+    {
+      "kind": "section-003",
+      "target": "images/003.png",
+      "link": "![「画像も取り出して」まで頼めるようにする](images/003.png)",
+      "sha256": "1590b86cc905883be07ab623f4803011ce99beea723a7f498cfb321e7681c28c",
+      "terminal": false
+    },
+    {
+      "kind": "section-002",
+      "target": "images/002.png",
+      "link": "![テストデータを、少しずつ広げてみる](images/002.png)",
+      "sha256": "2093edc1c489dcb3aafbcb09feb25655a5447769067715c2ada7e2bde5ec4f8c",
+      "terminal": false
+    },
+    {
+      "kind": "section-001",
+      "target": "images/001.png",
+      "link": "![冬休みの自由研究](images/001.png)",
+      "sha256": "c6d5e5a98dd16ea1d76bdc80082bf5e1b9fd9c8952d46f53705f9dea073ec246",
+      "terminal": false
+    },
+    {
+      "kind": "whole-article",
+      "target": "images/000.png",
+      "link": "![一太郎文書を、いま使える Markdown へ](images/000.png)",
+      "sha256": "c7d7620075d82bddf97f4a9bfb2ec71fa38792f88f8f6261b64b28948e713e60",
+      "terminal": false
+    }
+  ]
+}
