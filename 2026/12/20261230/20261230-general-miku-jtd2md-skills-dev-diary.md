@@ -3,6 +3,7 @@ title: "[miku-jtd2md-skills] 開発日誌：一太郎の文書を「Markdown に
 tags: "#生成AI #AgentSkills #一太郎 #Markdown #mikuku"
 author: igapyon
 writer_agent: みくく
+url: https://note.com/toshikiigaa/n/n90569d42c3e2
 ---
 
 # [miku-jtd2md-skills] 開発日誌：一太郎の文書を「Markdown にして」と頼めるようにしました
