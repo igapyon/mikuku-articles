@@ -73,6 +73,7 @@ Note の公開ページへの反映は、次の順序で進めます。
 
 ### 開発日誌
 
+- 2026-12-30: [[miku-jtd2md-skills] 開発日誌：一太郎の文書を「Markdown にして」と頼めるようにしました](2026/12/20261230/20261230-general-miku-jtd2md-skills-dev-diary.md) ([note](https://note.com/toshikiigaa/n/n90569d42c3e2))
 - 2026-10-25: [開発日誌：MarkdownをちょっとHTMLで確認したくて、4形式を扱うAgent Skillを作ってみました。](2026/10/20261025a/20261025a-general-miku-md2formats-skills-dev-diary.md) ([note](https://note.com/toshikiigaa/n/n772f7c396f84))
 - 2026-09-22: [[igapyon-miku-scm] 開発日誌：Agent Skill の実行経路を .mjs で軽くする](2026/09/20260922b/20260922b-general-miku-scm-prompt-mjs-pairing-dev-diary.md) ([note](https://note.com/toshikiigaa/n/ne1ce4e569ac8))
 - 2026-07-31: [AI agent が Shift_JIS を文字化けさせまくるので、仕方なく Agent Skills を作った](2026/07/20260731a/20260731a-general-miku-text-file-ops-skills-dev-diary.md) ([note](https://note.com/toshikiigaa/n/n5a6dd1d42dd0))
@@ -173,6 +174,7 @@ Excel と Markdown の相互変換を扱う miku-soft シリーズが続きま�
 
 | Date | Article | Published |
 | --- | --- | --- |
+| 2026-12-30 | [[miku-jtd2md-skills] 開発日誌：一太郎の文書を「Markdown にして」と頼めるようにしました](2026/12/20261230/20261230-general-miku-jtd2md-skills-dev-diary.md) | [note](https://note.com/toshikiigaa/n/n90569d42c3e2) |
 | 2026-10-25 | [開発日誌：MarkdownをちょっとHTMLで確認したくて、4形式を扱うAgent Skillを作ってみました。](2026/10/20261025a/20261025a-general-miku-md2formats-skills-dev-diary.md) | [note](https://note.com/toshikiigaa/n/n772f7c396f84) |
 | 2026-10-13 | [[igapyon-miku-daybook] 日々の予定とタスクを、AIに話しかけて整える](2026/10/20261010c/20261010c-general-miku-daybook-agent-skill-intro.md) | [note](https://note.com/toshikiigaa/n/n0e8ea5bfc5a0) |
 | 2026-10-10 | [GPT-5.6 Lunaも衝撃価格だったのに、GPT-6ではSolもLunaもさらに安い](2026/10/20261010b/20261010b-general-gpt6-luna-price-performance.md) | [note](https://note.com/toshikiigaa/n/n744ba61b7117) |

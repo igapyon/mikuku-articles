@@ -45,6 +45,7 @@ image_update_policy: preserve_existing
 
 ## 開発日誌
 
+- [[miku-jtd2md-skills] 開発日誌：一太郎の文書を「Markdown にして」と頼めるようにしました](https://note.com/toshikiigaa/n/n90569d42c3e2)（2026-12-30）
 - [開発日誌：MarkdownをちょっとHTMLで確認したくて、4形式を扱うAgent Skillを作ってみました。](https://note.com/toshikiigaa/n/n772f7c396f84)（2026-10-25）
 - [[igapyon-miku-scm] 開発日誌：Agent Skill の実行経路を .mjs で軽くする](https://note.com/toshikiigaa/n/ne1ce4e569ac8)（2026-09-22）
 - [AI agent が Shift_JIS を文字化けさせまくるので、仕方なく Agent Skills を作った](https://note.com/toshikiigaa/n/n5a6dd1d42dd0)（2026-07-31）
